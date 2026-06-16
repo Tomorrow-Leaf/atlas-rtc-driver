@@ -4,7 +4,7 @@
  *
  * Copyright (C) 2015 Micro Crystal SA
  * Alexandre Belloni <alexandre.belloni@bootlin.com>
- *
+ *zh debug
  */
 
 #include <linux/bcd.h>
